@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bilol Market — Yangi Hayot Tarzingiz</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-logo">
+      <span class="loader-b">B</span>
+      <span class="loader-text">ilol Market</span>
+    </div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header">
+    <div class="header-top">
+      <div class="container">
+        <div class="header-top-inner">
+          <div class="header-contacts">
+            <span><i class="fas fa-phone"></i> +998 90 123 45 67</span>
+            <span><i class="fas fa-clock"></i> 08:00 – 22:00</span>
+            <span><i class="fas fa-map-marker-alt"></i> Toshkent, O'zbekiston</span>
+          </div>
+          <div class="header-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#" class="logo">
+          <div class="logo-icon">B</div>
+          <div class="logo-text">
+            <span class="logo-name">Bilol</span>
+            <span class="logo-sub">Market</span>
+          </div>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero" class="nav-link active">Bosh sahifa</a></li>
+          <li><a href="#categories" class="nav-link">Kategoriyalar</a></li>
+          <li><a href="#products" class="nav-link">Mahsulotlar</a></li>
+          <li><a href="#offers" class="nav-link">Aksiyalar</a></li>
+          <li><a href="#about" class="nav-link">Haqimizda</a></li>
+          <li><a href="#contact" class="nav-link">Aloqa</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="nav-btn search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+          <button class="nav-btn cart-btn" id="cartBtn">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-badge" id="cartBadge">0</span>
+          </button>
+          <button class="nav-btn user-btn"><i class="fas fa-user"></i></button>
+          <button class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Search Bar -->
+    <div class="search-bar" id="searchBar">
+      <div class="container">
+        <div class="search-inner">
+          <input type="text" placeholder="Mahsulot qidiring..." id="searchInput"/>
+          <button class="search-submit"><i class="fas fa-search"></i> Qidirish</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-slider" id="heroSlider">
+      <div class="hero-slide active" style="--bg: url('https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="container slide-content">
+          <div class="slide-badge"><i class="fas fa-fire"></i> Eng yangi mahsulotlar</div>
+          <h1>Bilol Market<br/><span>— Sifat va</span><br/>Qulaylik!</h1>
+          <p>O'zbekistonning eng yaxshi mahsulotlari bir joyda. Har kuni yangi, har doim sifatli.</p>
+          <div class="hero-btns">
+            <a href="#products" class="btn-primary">Xarid qilish <i class="fas fa-arrow-right"></i></a>
+            <a href="#offers" class="btn-secondary">Aksiyalar</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong>10,000+</strong><span>Mahsulot</span></div>
+            <div class="stat"><strong>50,000+</strong><span>Xaridor</span></div>
+            <div class="stat"><strong>15+</strong><span>Filial</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="--bg: url('https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=1600&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="container slide-content">
+          <div class="slide-badge"><i class="fas fa-leaf"></i> Yangi keldi</div>
+          <h1>Meva va<br/><span>Sabzavotlar</span><br/>— Har kuni yangi!</h1>
+          <p>Bilol Market — bog'dan to stolingizgacha eng yangi mahsulotlar.</p>
+          <div class="hero-btns">
+            <a href="#products" class="btn-primary">Ko'rish <i class="fas fa-arrow-right"></i></a>
+            <a href="#categories" class="btn-secondary">Kategoriyalar</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="--bg: url('https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1600&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="container slide-content">
+          <div class="slide-badge"><i class="fas fa-truck"></i> Tez yetkazib berish</div>
+          <h1>Uyingizga<br/><span>Yetkazib</span><br/>Beramiz!</h1>
+          <p>2 soat ichida yetkazib berish. Bilol Market bilan xarid qilish yanada oson!</p>
+          <div class="hero-btns">
+            <a href="#contact" class="btn-primary">Buyurtma <i class="fas fa-arrow-right"></i></a>
+            <a href="#about" class="btn-secondary">Batafsil</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-dots" id="sliderDots"></div>
+      <button class="slider-next" id="sliderNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- PROMO BANNERS -->
+  <section class="promo-banners">
+    <div class="container">
+      <div class="banners-grid">
+        <div class="banner banner-green">
+          <div class="banner-icon"><i class="fas fa-truck"></i></div>
+          <div>
+            <h4>Bepul yetkazib berish</h4>
+            <p>100,000 so'mdan yuqori xaridlarda</p>
+          </div>
+        </div>
+        <div class="banner banner-orange">
+          <div class="banner-icon"><i class="fas fa-undo"></i></div>
+          <div>
+            <h4>Qaytarish kafolati</h4>
+            <p>3 kun ichida qaytaring</p>
+          </div>
+        </div>
+        <div class="banner banner-red">
+          <div class="banner-icon"><i class="fas fa-shield-alt"></i></div>
+          <div>
+            <h4>100% Sifat</h4>
+            <p>Bilol Market sifatiga ishoning</p>
+          </div>
+        </div>
+        <div class="banner banner-purple">
+          <div class="banner-icon"><i class="fas fa-headset"></i></div>
+          <div>
+            <h4>24/7 Qo'llab-quvvatlash</h4>
+            <p>Har doim siz bilan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Kategoriyalar</div>
+        <h2>Bilol Market <span>Assortimenti</span></h2>
+        <p>Barcha ehtiyojlaringiz uchun keng tanlov</p>
+      </div>
+      <div class="categories-grid">
+        <div class="cat-card" data-cat="meva">
+          <div class="cat-icon" style="--c: #f97316"><i class="fas fa-apple-alt"></i></div>
+          <h3>Meva & Sabzavot</h3>
+          <p>500+ mahsulot</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="cat-card" data-cat="go">
+          <div class="cat-icon" style="--c: #ef4444"><i class="fas fa-drumstick-bite"></i></div>
+          <h3>Go'sht & Baliq</h3>
+          <p>200+ mahsulot</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="cat-card" data-cat="sut">
+          <div class="cat-icon" style="--c: #3b82f6"><i class="fas fa-cheese"></i></div>
+          <h3>Sut mahsulotlari</h3>
+          <p>150+ mahsulot</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="cat-card" data-cat="non">
+          <div class="cat-icon" style="--c: #eab308"><i class="fas fa-bread-slice"></i></div>
+          <h3>Non & Shirinlik</h3>
+          <p>300+ mahsulot</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="cat-card" data-cat="ich">
+          <div class="cat-icon" style="--c: #10b981"><i class="fas fa-coffee"></i></div>
+          <h3>Ichimliklar</h3>
+          <p>180+ mahsulot</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="cat-card" data-cat="uy">
+          <div class="cat-icon" style="--c: #8b5cf6"><i class="fas fa-home"></i></div>
+          <h3>Uy kimyosi</h3>
+          <p>250+ mahsulot</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="cat-card" data-cat="go-zal">
+          <div class="cat-icon" style="--c: #ec4899"><i class="fas fa-spa"></i></div>
+          <h3>Go'zallik & Parvarishlash</h3>
+          <p>400+ mahsulot</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+        <div class="cat-card" data-cat="don">
+          <div class="cat-icon" style="--c: #84cc16"><i class="fas fa-seedling"></i></div>
+          <h3>Don mahsulotlari</h3>
+          <p>100+ mahsulot</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Mahsulotlar</div>
+        <h2>Bilol Market <span>Tavsiyalari</span></h2>
+        <p>Eng ko'p sotilayotgan va eng sifatli mahsulotlar</p>
+      </div>
+      <div class="products-filter">
+        <button class="filter-btn active" data-filter="all">Hammasi</button>
+        <button class="filter-btn" data-filter="yangi">Yangi</button>
+        <button class="filter-btn" data-filter="aksiya">Aksiya</button>
+        <button class="filter-btn" data-filter="top">Top sotuvchi</button>
+        <button class="filter-btn" data-filter="mahalliy">Mahalliy</button>
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <!-- Products will be rendered by JS -->
+      </div>
+      <div class="load-more-wrap">
+        <button class="btn-load-more" id="loadMoreBtn">
+          Yana ko'rsatish <i class="fas fa-chevron-down"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERS / SALE -->
+  <section class="offers" id="offers">
+    <div class="container">
+      <div class="section-header light">
+        <div class="section-tag">Aksiyalar</div>
+        <h2>Bilol Market <span>Maxsus Takliflari</span></h2>
+        <p>Faqat bugun va ertaga amal qiladi</p>
+      </div>
+      <div class="countdown-banner">
+        <div class="countdown-text">
+          <i class="fas fa-fire"></i>
+          <span>Aksiya tugashiga:</span>
+        </div>
+        <div class="countdown" id="countdown">
+          <div class="cd-block"><span id="cdH">00</span><label>Soat</label></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-block"><span id="cdM">00</span><label>Daqiqa</label></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-block"><span id="cdS">00</span><label>Soniya</label></div>
+        </div>
+      </div>
+      <div class="offers-grid" id="offersGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=600&q=80" alt="Bilol Market do'kon"/>
+          </div>
+          <div class="about-img-secondary">
+            <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=400&q=80" alt="Bilol Market mahsulotlari"/>
+          </div>
+          <div class="about-badge-float">
+            <strong>15+</strong>
+            <span>yillik tajriba</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-tag">Haqimizda</div>
+          <h2>Bilol Market — <span>Ishonchli Do'koningiz</span></h2>
+          <p class="about-lead">2009-yildan beri O'zbekiston xalqiga sifatli va arzon mahsulotlar taqdim etib kelmoqdamiz.</p>
+          <p>Bilol Market — bu nafaqat do'kon, bu yangi hayot tarzi. Har bir xaridingizda sifatni his qiling, har bir tashrif buyurganingizda iliqlikni sezib turing. Bizning maqsadimiz — sizning hayotingizni osonlashtirish.</p>
+          <div class="about-features">
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-check-circle"></i></div>
+              <div>
+                <h4>Sertifikatli mahsulotlar</h4>
+                <p>Barcha mahsulotlarimiz sifat nazoratidan o'tgan</p>
+              </div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-leaf"></i></div>
+              <div>
+                <h4>Tabiiy va ekologik</h4>
+                <p>Mahalliy fermerlardan bevosita xarid</p>
+              </div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-users"></i></div>
+              <div>
+                <h4>Bilol jamoasi</h4>
+                <p>500+ professional xodimlar sizga xizmat ko'rsatadi</p>
+              </div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-map-marked-alt"></i></div>
+              <div>
+                <h4>15 ta filial</h4>
+                <p>Toshkent bo'ylab qulay joylarda</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn-primary">Biz bilan bog'laning <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTERS -->
+  <section class="counters">
+    <div class="container">
+      <div class="counters-grid">
+        <div class="counter-item" data-target="50000">
+          <div class="counter-icon"><i class="fas fa-users"></i></div>
+          <div class="counter-num" id="c1">0</div>
+          <div class="counter-label">Mamnun xaridorlar</div>
+        </div>
+        <div class="counter-item" data-target="10000">
+          <div class="counter-icon"><i class="fas fa-box-open"></i></div>
+          <div class="counter-num" id="c2">0</div>
+          <div class="counter-label">Mahsulot turi</div>
+        </div>
+        <div class="counter-item" data-target="15">
+          <div class="counter-icon"><i class="fas fa-store"></i></div>
+          <div class="counter-num" id="c3">0</div>
+          <div class="counter-label">Filiallar</div>
+        </div>
+        <div class="counter-item" data-target="15">
+          <div class="counter-icon"><i class="fas fa-award"></i></div>
+          <div class="counter-num" id="c4">0</div>
+          <div class="counter-label">Yillik tajriba</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Fikrlar</div>
+        <h2>Bilol Market <span>Xaridorlari</span></h2>
+        <p>Mijozlarimiz nima deydi?</p>
+      </div>
+      <div class="testimonials-slider" id="testimonialsSlider">
+        <div class="test-cards" id="testCards">
+          <div class="test-card active">
+            <div class="test-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Bilol Market — mening sevimli do'konim! Har safar kelganimda yangi va sifatli mahsulotlar topaman. Narxlar ham juda qulay!"</p>
+            <div class="test-author">
+              <img src="https://i.pravatar.cc/60?img=1" alt="Aziz"/>
+              <div><strong>Aziz Karimov</strong><span>Toshkent</span></div>
+            </div>
+          </div>
+          <div class="test-card">
+            <div class="test-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Sabzavot va mevalar doim yangi va mazali. Bilol Market bo'lmasa, boshqa yerga bormayman. Xodimlar ham juda muloyim."</p>
+            <div class="test-author">
+              <img src="https://i.pravatar.cc/60?img=5" alt="Malika"/>
+              <div><strong>Malika Rahimova</strong><span>Chilonzor</span></div>
+            </div>
+          </div>
+          <div class="test-card">
+            <div class="test-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+            <p>"Bilol Market katta assortimentiga hayrondaman! Hamma narsa bir joyda — bu juda qulay. Yetkazib berish xizmati ham ajoyib."</p>
+            <div class="test-author">
+              <img src="https://i.pravatar.cc/60?img=8" alt="Jasur"/>
+              <div><strong>Jasur Toshmatov</strong><span>Yunusobod</span></div>
+            </div>
+          </div>
+          <div class="test-card">
+            <div class="test-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Onlayn xarid qilish juda oson. Bilol Market saytidan buyurtma berdim, 1.5 soatda eshigimga yetkazib berishdi!"</p>
+            <div class="test-author">
+              <img src="https://i.pravatar.cc/60?img=12" alt="Nilufar"/>
+              <div><strong>Nilufar Yusupova</strong><span>Mirzo Ulug'bek</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="test-nav">
+          <button id="testPrev"><i class="fas fa-arrow-left"></i></button>
+          <button id="testNext"><i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP PROMO -->
+  <section class="app-promo">
+    <div class="container">
+      <div class="app-inner">
+        <div class="app-content">
+          <div class="section-tag">Ilovamiz</div>
+          <h2>Bilol Market <span>Ilovasini</span> Yuklab oling!</h2>
+          <p>Uyingizdan chiqmasdan xarid qiling. Bilol Market ilovasi orqali barcha mahsulotlarni qulay narxlarda buyurtma bering.</p>
+          <ul class="app-features">
+            <li><i class="fas fa-check"></i> Eksklyuziv chegirmalar</li>
+            <li><i class="fas fa-check"></i> Real vaqtda kuzatuv</li>
+            <li><i class="fas fa-check"></i> Qulay to'lov usullari</li>
+            <li><i class="fas fa-check"></i> Tez yetkazib berish</li>
+          </ul>
+          <div class="app-btns">
+            <a href="#" class="app-btn">
+              <i class="fab fa-google-play"></i>
+              <div><small>Yuklab olish</small><strong>Google Play</strong></div>
+            </a>
+            <a href="#" class="app-btn">
+              <i class="fab fa-apple"></i>
+              <div><small>Yuklab olish</small><strong>App Store</strong></div>
+            </a>
+          </div>
+        </div>
+        <div class="app-mockup">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-header">
+                <div class="phone-logo">B</div>
+                <span>Bilol Market</span>
+              </div>
+              <div class="phone-banner"></div>
+              <div class="phone-cats">
+                <div class="pc"><i class="fas fa-apple-alt"></i></div>
+                <div class="pc"><i class="fas fa-drumstick-bite"></i></div>
+                <div class="pc"><i class="fas fa-cheese"></i></div>
+                <div class="pc"><i class="fas fa-bread-slice"></i></div>
+              </div>
+              <div class="phone-product"></div>
+              <div class="phone-product"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Aloqa</div>
+        <h2>Bilol Market bilan <span>Bog'laning</span></h2>
+        <p>Savol yoki takliflaringiz bo'lsa, biz doim tayyormiz</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Bosh ofis manzili</h4>
+              <p>Toshkent sh., Chilonzor tumani,<br/>Bunyodkor ko'chasi, 15-uy</p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Telefon</h4>
+              <p>+998 90 123 45 67<br/>+998 71 234 56 78</p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>info@bilolmarket.uz<br/>bilol@market.uz</p>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Ish vaqti</h4>
+              <p>Har kuni: 08:00 – 22:00<br/>Dam olish kuni yo'q</p>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="#" class="cs-btn instagram"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="#" class="cs-btn telegram"><i class="fab fa-telegram"></i> Telegram</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>Xabar yuboring</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Ismingiz</label>
+              <input type="text" placeholder="Ismingizni kiriting" required/>
+            </div>
+            <div class="form-group">
+              <label>Telefon</label>
+              <input type="tel" placeholder="+998 __ ___ __ __" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="email@example.com"/>
+          </div>
+          <div class="form-group">
+            <label>Xabar</label>
+            <textarea rows="4" placeholder="Xabaringizni yozing..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">
+            Yuborish <i class="fas fa-paper-plane"></i>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Xabaringiz muvaffaqiyatli yuborildi!
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="logo">
+              <div class="logo-icon">B</div>
+              <div class="logo-text">
+                <span class="logo-name">Bilol</span>
+                <span class="logo-sub">Market</span>
+              </div>
+            </a>
+            <p>Bilol Market — O'zbekistondagi eng yaxshi supermarket tarmog'i. Sifat, arzon narx va qulaylik — biz haqimizda!</p>
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-telegram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h4>Tezkor havolalar</h4>
+            <ul>
+              <li><a href="#hero">Bosh sahifa</a></li>
+              <li><a href="#categories">Kategoriyalar</a></li>
+              <li><a href="#products">Mahsulotlar</a></li>
+              <li><a href="#offers">Aksiyalar</a></li>
+              <li><a href="#about">Haqimizda</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Xizmatlar</h4>
+            <ul>
+              <li><a href="#">Yetkazib berish</a></li>
+              <li><a href="#">Onlayn xarid</a></li>
+              <li><a href="#">Korporativ buyurtma</a></li>
+              <li><a href="#">Kafolat va qaytarish</a></li>
+              <li><a href="#">Hamkorlik</a></li>
+            </ul>
+          </div>
+          <div class="footer-newsletter">
+            <h4>Bilol Market yangiliklari</h4>
+            <p>Aksiya va yangiliklar haqida birinchi bo'lib xabar toping!</p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Email manzilingiz"/>
+              <button><i class="fas fa-arrow-right"></i></button>
+            </div>
+            <div class="footer-apps">
+              <a href="#" class="fa-mini"><i class="fab fa-google-play"></i> Google Play</a>
+              <a href="#" class="fa-mini"><i class="fab fa-apple"></i> App Store</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2024 <strong>Bilol Market</strong>. Barcha huquqlar himoyalangan.</p>
+        <div class="footer-pay">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <img src="https://uzcard.uz/favicon.ico" alt="Uzcard" style="height:20px;border-radius:3px"/>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-cart"></i> Savat</h3>
+      <button id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty">
+        <i class="fas fa-shopping-basket"></i>
+        <p>Savat bo'sh</p>
+        <a href="#products" class="btn-primary" id="goShopBtn">Xarid qilish</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter"></div>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
